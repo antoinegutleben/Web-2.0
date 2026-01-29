@@ -1,0 +1,109 @@
+body
+{
+	width : 1024px;
+	margin : auto ;
+	background-color: rgba(255, 255, 128, 0.5);
+}
+
+h1 /* centre le titre, couleur bleue et titre ombré*/
+{
+	color : #4444FF;
+	text-align : center;
+	text-shadow:4px 4px 4px blue;
+}
+
+
+h2 /* couleur des titres de niveau 2*/
+{
+	color: #990000;
+}
+
+p /* justifie le texte */
+{
+	text-align:justify;
+}
+
+nav /* pour créer une première colonne de largeur fixée*/
+{
+	display : inline-block ;
+	width : 200px;
+	vertical-align: top; 
+	
+	
+	
+}
+
+section /* pour créer une seconde colonne de largeur fixée*/
+{
+	display : inline-block ;
+	width : 800px;
+	vertical-align: top;
+	background-image:url("images/web.jpg");
+	background-size:cover;
+	background-color: rgb(255, 255, 128);
+	
+}
+
+
+header/* centre l'en-tête, définit le fond en noir et la couleur du texte*/
+{
+	background-color : #000000;
+	text-align : center;
+	
+	color : #2299FF;
+}
+
+
+footer /* centre le pied de page*/
+{
+	background-color : #505050; /*gris*/
+	color : #2299FF;
+	text-align:center 
+}
+
+img /* fait flotter les images à droite*/
+{
+	float:right;
+	margin-left:10px;
+}
+
+ul
+{
+	margin:5px;
+	padding:0px;
+	
+
+}
+ul li
+{
+	list-style-type:none;
+	width:180px;
+	padding:3px 3px;
+	margin-bottom: 10px;
+	border:2px inset #999;
+	border-radius: 10px;
+	background-color:purple;
+	
+}
+
+ul li a
+{
+	display:inline-block;
+	text-decoration:none;
+	padding:3px;
+	font-size:20px;
+	text-align:justify;
+	font-family:fantasy;
+	color:#7FC6BC;
+}
+ul li:hover{
+	background-color:#BB0090;
+}
+
+ul li:hover a
+{
+	font-size:22px;
+	font-style:oblique;
+	color: aqua;
+	
+}

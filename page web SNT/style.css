@@ -1,0 +1,58 @@
+body
+{
+	width : 1024px;
+	margin : auto ;
+}
+
+h1 /* centre le titre, couleur bleue et titre ombré*/
+{
+	color : #4444FF;
+	text-align : center;
+	text-shadow:2px 2px 2px blue;
+}
+
+
+h2 /* couleur des titres de niveau 2*/
+{
+	color: #990000;
+}
+
+p /* justifie le texte */
+{
+	text-align:justify;
+}
+nav /* pour créer une première colonne de largeur fixée*/
+{
+	display : inline-block ;
+	width : 200px;
+	vertical-align: top; 
+}
+
+section /* pour créer une seconde colonne de largeur fixée*/
+{
+	display : inline-block ;
+	width : 800px;
+	vertical-align: top;
+}
+
+header /* centre l'en-tête, définit le fond en noir et la couleur du texte*/
+{
+	background-color : #000000;
+	text-align : center;
+	
+	color : #2299FF;
+}
+
+
+footer /* centre le pied de page*/
+{
+	background-color : #000000;
+	color : #2299FF;
+	text-align:center;
+}
+
+img /* fait flotter les images à droite*/
+{
+	float:right;
+	margin-left:10px;
+}
